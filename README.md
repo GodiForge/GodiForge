@@ -16,7 +16,7 @@
 
 Fort de plus de **15 ans d'expérience dans le secteur de l'énergie et de l'industrie**, mon parcours s'est construit au plus près des infrastructures techniques avant d'évoluer vers l'administration de bases de données patrimoniales, le pilotage de la performance opérationnelle et la **Data Quality en ingénierie nucléaire sur projets transverses**.
 
-Mon socle technique associe une double formation initiale en **Électrotechnique (BTS Électrotechnique)** et en **Réseaux & Télécommunications (BTS Réseaux & Télécoms)**, complétée par la certification **Data Engineer (Niveau 7 / Bac+5 — Expert en ingénierie et science des données)**. Cette combinaison — maîtrise des systèmes industriels, des réseaux et de la donnée métier — me permet de concevoir des pipelines et architectures Data/IA fiables, sécurisés et alignés sur les enjeux opérationnels.
+Mon socle technique associe une double formation initiale en **Électrotechnique (BTS Électrotechnique)** et en **Réseaux & Télécommunications (BTS Réseaux & Télécoms)**, complétée par la certification **Data Engineer (Niveau 7 / Bac+5 — Expert en ingénierie et science des données)**. Cette combinaison maîtrise des systèmes industriels, des réseaux et de la donnée métier me permet de concevoir des pipelines et architectures Data/IA fiables, sécurisés et alignés sur les enjeux opérationnels.
 
 ---
 
