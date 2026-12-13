@@ -14,25 +14,26 @@
 
 ### À propos — Un profil hybride Terrain, Qualité & Ingénierie Data
 
-Fort de plus de **15 ans d'expérience dans le secteur de l'énergie (EDF, Enedis)** et l'industrie (STMicroelectronics), mon parcours s'est construit au plus près du terrain avant d'évoluer vers l'administration de bases de données patrimoniales, le pilotage de la performance opérationnelle et la **Data Quality en ingénierie nucléaire sur projets transverses**.
+Fort de plus de **15 ans d'expérience dans le secteur de l'énergie et de l'industrie**, mon parcours s'est construit au plus près des infrastructures techniques avant d'évoluer vers l'administration de bases de données patrimoniales, le pilotage de la performance opérationnelle et la **Data Quality en ingénierie nucléaire sur projets transverses**.
 
-J'ai complété ce socle métier par la certification **Data Engineer (Niveau 7 / Bac+5 — Expert en ingénierie et science des données)**. Ma double culture — **infrastructures/réseaux (BTS Réseaux & Télécoms)** et **rigueur opérationnelle terrain** — me permet de concevoir des pipelines et architectures Data/IA fiables, sécurisés, documentés et alignés sur les réalités des équipes métiers.
+Mon socle technique associe une double formation initiale en **Électrotechnique (BTS Électrotechnique)** et en **Réseaux & Télécommunications (BTS Réseaux & Télécoms)**, complétée par la certification **Data Engineer (Niveau 7 / Bac+5 — Expert en ingénierie et science des données)**. Cette combinaison — maîtrise des systèmes industriels, des réseaux et de la donnée métier — me permet de concevoir des pipelines et architectures Data/IA fiables, sécurisés et alignés sur les enjeux opérationnels.
 
 ---
 
-### Parcours Opérationnel & Savoir-être (Énergie & Industrie)
+### Expertises Opérationnelles & Savoir-être (Énergie & Industrie)
 
-Ce qui distingue mon approche de Data Engineer : une connaissance concrète du cycle de vie de la donnée, depuis sa collecte sur le terrain jusqu'au pilotage stratégique.
+Ce qui distingue mon approche de Data Engineer : une compréhension concrète du cycle de vie de la donnée, depuis sa production sur les réseaux et équipements industriels jusqu'au pilotage stratégique.
 
-* **Relation Client & Savoir-être Terrain — *Technicien Clientèle (ErDF)* :**
-  * Interventions directes au domicile et sur site auprès des **abonnés particuliers et professionnels** (mise en service, diagnostic, dépannage).
-  * **Savoir-être éprouvé :** écoute active, pédagogie technique face à des interlocuteurs non spécialistes, sang-froid et **gestion de litiges** en situation sensible.
-* **Cartographie Réseaux & Pilotage de Prestataires — *Gestionnaire BDD Patrimoine Senior (Enedis — 8 ans)* :**
-  * Administration et fiabilisation des bases de données réseaux haute précision (échelles **1/200<sup>e</sup>** et **1/2000<sup>e</sup>**), gestion des plans vectoriels et préparation de la transition vers le format raster.
-  * **Gestion de prestataires externes :** pilotage des cabinets de géomètres et topographes (passation des commandes, contrôle qualité des livrables, évaluations et suivi financier).
-* **Chaînes Communicantes, Data Quality & Gouvernance — *Appui Management (Enedis) & Data Qualiticien (EDF)* :**
-  * Suivi de la **transmission de données et du fonctionnement des chaînes communicantes (compteurs communicants)** et des indicateurs de régulation incitative de la qualité de service.
-  * **Animation transversale & ETL :** conduite de revues mensuelles de performance auprès des responsables de service (segments **particuliers, professionnels et entreprises**), conception de pipelines de qualification (`Python`, `Parquet`) et pilotage de tableaux de bord **Power BI** sur des projets transverses en ingénierie nucléaire.
+* **Smart Grids, Chaînes Communicantes & Data Quality (Énergie & Ingénierie Nucléaire) :**
+  * Suivi de la **transmission de données et du fonctionnement des chaînes communicantes (compteurs communicants et réseaux intelligents / Smart Grids)** ainsi que des indicateurs réglementaires de qualité de service.
+  * **Gouvernance & ETL :** conception de pipelines de qualification (`Python`, `Parquet`) et pilotage de tableaux de bord **Power BI** pour fiabiliser les données sur des projets transverses en **ingénierie nucléaire**.
+  * **Animation transversale :** conduite de revues mensuelles de performance auprès des responsables de service (segments particuliers, professionnels et entreprises).
+* **Cartographie Patrimoniale & Pilotage de Prestataires (Distribution d'Électricité) :**
+  * Administration et fiabilisation de bases de données patrimoniales sur des **réseaux de distribution d'électricité à différentes échelles**, gestion de **plans vectoriels** et **préparation à la transition vers le format raster**.
+  * **Gestion de prestataires externes :** pilotage de cabinets de **géomètres-topographes** (passation des commandes, contrôle qualité des livrables cartographiques, évaluations et suivi financier).
+* **Diagnostic Terrain, Relation Usagers & Savoir-être :**
+  * Interventions directes sur site et chez les clients particuliers et professionnels (mise en service, diagnostic sur organes d'alimentation, dépannage) ainsi qu'expérience en métrologie et contrôle qualité en environnement industriel de haute précision.
+  * **Savoir-être éprouvé :** écoute active, pédagogie technique auprès d'interlocuteurs non spécialistes, sang-froid et **gestion de litiges** en situation sensible.
 
 ---
 
@@ -99,7 +100,7 @@ Par passion pour l'infrastructure, les réseaux et l'automatisation, j'entretien
 
 * **Ce que j'aime particulièrement :**
   * **Concevoir des architectures de données propres et pérennes :** modéliser des bases relationnelles (`SQL`), patrimoniales ou orientées documents (`MongoDB`) et structurer des flux `ETL` automatisés et fiables.
-  * **Garantir la qualité et la gouvernance de la donnée :** auditer les sources, éliminer les anomalies en amont (héritage de mon parcours de *Data Qualiticien* et *Gestionnaire BDD*) et rendre les données directement exploitables par les métiers.
+  * **Garantir la qualité et la gouvernance de la donnée :** auditer les sources, éliminer les anomalies en amont (héritage de mon expertise en *Data Quality* et *Bases de Données Patrimoniales*) et rendre les données directement exploitables par les métiers.
   * **Fédérer le terrain et la technique :** traduire des besoins opérationnels concrets en solutions data robustes, en maintenant une communication claire avec les utilisateurs, prestataires et décideurs.
 * **Ce qui m'a le plus challengé (et fait progresser) :**
   * **Le basculement de l'infrastructure physique vers le Cloud 100 % managé :** habitué aux serveurs physiques, à la virtualisation (`Proxmox`, `VMware`) et aux réseaux locaux, l'adoption des architectures serverless (`Cloud Run`), des pipelines distribués (`Spark`, `Databricks`) et du pilotage financier **FinOps** a représenté un changement de paradigme stimulant, désormais pleinement intégré.
