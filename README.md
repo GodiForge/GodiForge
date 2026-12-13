@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Mikaël Godinho (GodiForge) — Data Engineer</h1>
+  <h1>Mikaël Godinho — Data Engineer</h1>
   <p>
     <strong>De la qualité et de la modélisation des données à l'industrialisation de pipelines Data & IA</strong>
   </p>
