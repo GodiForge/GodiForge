@@ -14,7 +14,7 @@
 
 ### À propos — Un profil hybride Terrain, Qualité & Ingénierie Data
 
-Fort de plus de **12 ans d'expérience dans le secteur de l'énergie (EDF, Enedis)** — de l'administration de bases de données patrimoniales et réseaux jusqu'au pilotage de la qualité des données (**Data Qualiticien en ingénierie nucléaire sur projets transverses**) — j'ai consolidé mon expertise par la certification **Data Engineer (Niveau 7 / Bac+5 — Expert en ingénierie et science des données)**.
+Fort de plus de **15 ans d'expérience dans le secteur de l'énergie (EDF, Enedis)** — de l'administration de bases de données patrimoniales et réseaux jusqu'au pilotage de la qualité des données (**Data Qualiticien en ingénierie nucléaire sur projets transverses**) — j'ai consolidé mon expertise par la certification **Data Engineer (Niveau 7 / Bac+5 — Expert en ingénierie et science des données)**.
 
 Mon socle initial en **réseaux informatiques et systèmes (Linux, virtualisation, sécurité)** couplé à ma culture de la **Data Quality** et du pilotage d'indicateurs me permet de concevoir des architectures de données fiables, sécurisées, automatisées et orientées valeur métier.
 
