@@ -15,7 +15,8 @@
 
 ## À propos
 
-Certifié **Data Engineer (Niveau 7 / Bac+5 — Expert en ingénierie et science des données)**, je conçois des pipelines ETL/ELT, des architectures Cloud scalables et des solutions IA/RAG prêtes pour la production.
+En parcours **Data Engineer (Niveau 7 / Bac+5 — Expert en ingénierie et science des données)**, je conçois des pipelines ETL/ELT, des architectures Cloud scalables et des solutions IA/RAG prêtes pour la production.
+
 
 Mon parcours s'appuie sur une base technique de **plus de 15 ans dans l'énergie et l'industrie** (BTS Électrotechnique, BTS Réseaux & Télécoms), qui m'a donné une culture concrète de la **fiabilité**, de la **qualité de données** (Smart Grids, SIG, ingénierie nucléaire) et du dialogue avec les métiers.
 
@@ -70,7 +71,7 @@ Mon parcours s'appuie sur une base technique de **plus de 15 ans dans l'énergie
 
 ---
 
-## Parcours antérieur & Labo personnel (en bref)
+## Parcours antérieur & Labo personnel
 
 * **Énergie, Smart Grids & Data Quality (+15 ans)** : suivi des chaînes communicantes (compteurs intelligents), pipelines `Python`/`Parquet` et tableaux de bord `Power BI` en **ingénierie nucléaire**, animation de revues de performance.
 * **Cartographie patrimoniale & Prestataires** : administration de bases réseaux électriques (vectoriel / transition raster) et pilotage qualité/financier de cabinets de géomètres-topographes.
