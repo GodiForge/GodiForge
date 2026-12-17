@@ -1,116 +1,92 @@
 <div align="center">
   <h1>Mikaël Godinho — Data Engineer</h1>
   <p>
-    <strong>De la qualité et de la modélisation des données à l'industrialisation de pipelines Data & IA</strong>
+    <strong>Pipelines Data, Architectures Cloud &amp; Industrialisation IA (RAG)</strong>
   </p>
   <p>
     <a href="https://github.com/GodiForge"><img src="https://img.shields.io/badge/GitHub-GodiForge-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
     <a href="https://www.linkedin.com/in/mikael-godinho/"><img src="https://img.shields.io/badge/LinkedIn-Mikaël_Godinho-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
     <a href="mailto:mikael.godinho@gmail.com"><img src="https://img.shields.io/badge/Email-mikael.godinho@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   </p>
+  <p><em>13 projets Data Engineer réalisés · Tours / Centre-Val de Loire</em></p>
 </div>
 
 ---
 
-### À propos — Un profil hybride Terrain, Qualité & Ingénierie Data
+## À propos
 
-Fort de plus de **15 ans d'expérience dans le secteur de l'énergie et de l'industrie**, mon parcours s'est construit au plus près des infrastructures techniques avant d'évoluer vers l'administration de bases de données patrimoniales, le pilotage de la performance opérationnelle et la **Data Quality en ingénierie nucléaire sur projets transverses**.
+Certifié **Data Engineer (Niveau 7 / Bac+5 — Expert en ingénierie et science des données)**, je conçois des pipelines ETL/ELT, des architectures Cloud scalables et des solutions IA/RAG prêtes pour la production.
 
-Mon socle technique associe une double formation initiale en **Électrotechnique (BTS Électrotechnique)** et en **Réseaux & Télécommunications (BTS Réseaux & Télécoms)**, complétée par la certification **Data Engineer (Niveau 7 / Bac+5 — Expert en ingénierie et science des données)**. Cette combinaison maîtrise des systèmes industriels, des réseaux et de la donnée métier me permet de concevoir des pipelines et architectures Data/IA fiables, sécurisés et alignés sur les enjeux opérationnels.
-
----
-
-### Expertises Opérationnelles & Savoir-être (Énergie & Industrie)
-
-Ce qui distingue mon approche de Data Engineer : une compréhension concrète du cycle de vie de la donnée, depuis sa production sur les réseaux et équipements industriels jusqu'au pilotage stratégique.
-
-* **Smart Grids, Chaînes Communicantes & Data Quality (Énergie & Ingénierie Nucléaire) :**
-  * Suivi de la **transmission de données et du fonctionnement des chaînes communicantes (compteurs communicants et réseaux intelligents / Smart Grids)** ainsi que des indicateurs réglementaires de qualité de service.
-  * **Gouvernance & ETL :** conception de pipelines de qualification (`Python`, `Parquet`) et pilotage de tableaux de bord **Power BI** pour fiabiliser les données sur des projets transverses en **ingénierie nucléaire**.
-  * **Animation transversale :** conduite de revues mensuelles de performance auprès des responsables de service (segments particuliers, professionnels et entreprises).
-* **Cartographie Patrimoniale & Pilotage de Prestataires (Distribution d'Électricité) :**
-  * Administration et fiabilisation de bases de données patrimoniales sur des **réseaux de distribution d'électricité à différentes échelles**, gestion de **plans vectoriels** et **préparation à la transition vers le format raster**.
-  * **Gestion de prestataires externes :** pilotage de cabinets de **géomètres-topographes** (passation des commandes, contrôle qualité des livrables cartographiques, évaluations et suivi financier).
-* **Diagnostic Terrain, Relation Usagers & Savoir-être :**
-  * Interventions directes sur site et chez les clients particuliers et professionnels (mise en service, diagnostic sur organes d'alimentation, dépannage) ainsi qu'expérience en métrologie et contrôle qualité en environnement industriel de haute précision.
-  * **Savoir-être éprouvé :** écoute active, pédagogie technique auprès d'interlocuteurs non spécialistes, sang-froid et **gestion de litiges** en situation sensible.
+Mon parcours s'appuie sur une base technique de **plus de 15 ans dans l'énergie et l'industrie** (BTS Électrotechnique, BTS Réseaux & Télécoms), qui m'a donné une culture concrète de la **fiabilité**, de la **qualité de données** (Smart Grids, SIG, ingénierie nucléaire) et du dialogue avec les métiers.
 
 ---
 
-### Compétences Clés
+## Projets phares — Parcours Data Engineer
 
-* **Ingénierie & Orchestration Data :** Conception de pipelines ETL/ELT automatisés, format columnaire (`Parquet`), traitement distribué et temps réel (`Python`, `Pandas`, `PyArrow`, `NumPy`, `Kestra`, `Airbyte`, `Apache Spark`, `Redpanda/Kafka`, `DuckDB`, `Databricks`).
-* **Bases de Données & Modélisation :** Architecture relationnelle (`SQL`, modélisation `MCD/MLD/MPD`, normalisation `3NF`, `CTE`, fonctions de fenêtrage), bases NoSQL orientées documents (`MongoDB`, pipelines d'agrégation, `RBAC`), bases patrimoniales/SIG et bases vectorielles (`Qdrant`, `Faiss`).
-* **IA, NLP & Machine Learning :** Systèmes **RAG** (*Retrieval-Augmented Generation*), agents IA (`smolagents`), orchestration LLM (`LangChain`, `Mistral AI`), évaluation quantitative (`Ragas`), apprentissage supervisé (`Scikit-learn`) et exposition via API (`FastAPI`, `Streamlit`).
-* **Cloud, DevOps, Réseaux & Virtualisation :** Architectures Cloud (`GCP Cloud Run`, `Redis`), conteneurisation (`Docker`, `Docker Compose`), intégration continue et tests automatisés (`Git`, `GitHub Actions`, `pytest`), conformité **RGPD**, contrôle d'accès (`JWT`, `RBAC`) et administration systèmes/réseaux (`Linux`, `Proxmox VE`, `VMware`, `VPN`, `TCP/IP`).
-* **Pilotage, BI & Gouvernance :** Audit d'environnements décisionnels (`OLAP`), pilotage de la qualité des données et d'indicateurs de performance (`Power BI`), gestion de projet Agile (`MoSCoW`, analyse des risques), suivi de prestataires et approche **FinOps** (chiffrage `BUILD` et `OPEX`).
+### 1. IA / RAG & Machine Learning — *Puls-Events & Seattle Energy* (P13, P11 & P06)
+* **[P13 — Puls-Events MVP (Design, Cloud & FinOps)](https://github.com/GodiForge/p13_systeme_ia_du_poc_au_mvp_et_portfolio_data_engineer)** : passage à l'échelle nationale (`46 588` événements actifs au 17/12/2026) — architecture **GCP Cloud Run**, **Qdrant Cloud (`eu-west`)**, mémoire **Redis** (10 tours + cache exact 15 min), reranker **`BAAI/bge-reranker-v2-m3`**, agent web **`smolagents` + Serper** en fallback, observabilité **Langfuse**, RGPD (*opt-in*, TTL 30 j, pseudonymisation SHA-256 + sel 90 j), pilotage `MoSCoW` (`26,0 j/h` dev sur `36,0 j`) et chiffrage FinOps (**`3 450 €` Build / `~198 €/mois` OPEX**, `~1 000 €/mois` à ×10).
+* **[P11 — Puls-Events POC RAG](https://github.com/GodiForge/p11-puls-events-rag)** : assistant culturel RAG local (`Python 3.12`, `LangChain`, `Mistral AI`, `Faiss`, `Streamlit`) sur `1 496` événements (`2 020` chunks `1 024D`) — **`6/6` tests `pytest`**, ciblage ville Top-5 **`100 %` (`10/10`)**, latence moyenne **`2,06 s`**, coût API `< 0,15 €` et scores **Ragas** de `0,8309` (*Faithfulness*), `0,8113` (*Answer Relevancy*), `0,8750` (*Context Recall*) et `0,9238` (*Answer Similarity*).
+* **[P06 — Seattle Energy](https://github.com/GodiForge/p06-predict-conso-seattle-energy)** : *feature engineering*, régression supervisée (`Scikit-learn`) pour la consommation énergétique de bâtiments et exposition via **API REST**.
 
----
+### 2. Orchestration, Streaming & Cloud — *InduTech, Bottleneck & Sport Data* (P09, P10 & P12)
+* **[P09 — InduTech Tickets POC](https://github.com/GodiForge/p09-indutech-tickets-poc)** : architecture Cloud, traitement distribué (`Apache Spark`, `Databricks`) et flux temps réel (`Redpanda`).
+* **[P10 — Bottleneck Pipeline](https://github.com/GodiForge/p10-bottleneck-kestra-pipeline)** & **[P12 — Sport Data Solution](https://github.com/GodiForge/p12-sport-data-solution-poc)** : orchestration automatisée de workflows (`Kestra`), analytique rapide (`DuckDB`, `Databricks`), optimisation SQL, tests pré-production et suivi continu des flux.
 
-### Projets Phares
-
-#### 1. Intelligence Artificielle (RAG) & Machine Learning Supervisé — *Puls-Events & Seattle Energy* (P06, P11 & P13)
-* **Chatbot RAG Culturel — Du POC au MVP Scalable (*Puls-Events* — P11 & P13) :**
-  * **POC (P11) :** Collecte filtrée sur OpenDataSoft, nettoyage HTML, découpage en `2 020` chunks (`1 496` événements propres), indexation `Faiss` avec `mistral-embed` (`1 024D`), validation de `6/6` tests `pytest`, **100 %** de réussite sur le ciblage ville Top-5, scores `Ragas` entre **0,81 et 0,92** et latence moyenne de **2,06 s**.
-  * **MVP & Pilotage (P13) :** Conception de l'architecture cible scalable (`GCP Cloud Run`, `Qdrant HNSW`, `Redis` pour la mémoire de session 10 tours et le cache), pré-filtrage géographique natif, recherche web temps réel via `smolagents`, observabilité `Langfuse`, conformité RGPD et chiffrage FinOps (`3 450 €` Build / `~195 €/mois` OPEX).
-* **Modélisation Prédictive & Exposition API (*Seattle Energy* — P06) :**
-  * Préparation des données, *feature engineering*, entraînement et comparaison d'algorithmes de régression supervisée (`Scikit-learn`) pour anticiper la consommation énergétique et les émissions de bâtiments, avec exposition des prédictions via **API REST**.
-
-#### 2. Orchestration & Automatisation de Flux Data — *Bottleneck & Sport Data* (P10 & P12)
-* **Contexte :** Fiabiliser, ordonnancer et superviser les flux de données critiques d'entreprises tech et sportives.
-* **Réalisations clés :** Création de workflows automatisés avec `Kestra`, traitement analytique haute performance sous `DuckDB` et `Databricks`, paramétrage des pipelines, contrôle continu de l'intégration des données et mise en place de tests de validation avant mise en production.
-
-#### 3. Pipelines NoSQL Conteneurisés & Sécurisés — *Données Médicales & Airbnb* (P05, P07 & P08)
-* **Contexte :** Concevoir des infrastructures de stockage flexibles capables d'absorber et de sécuriser des données massives ou sensibles.
-* **Réalisations clés :** Automatisation du nettoyage et de la migration vers `MongoDB`, conteneurisation complète avec `Docker`, implémentation de politiques de sécurité par rôles (`RBAC`), intégration via `Airbyte` et rédaction de la documentation technique d'exploitation.
+### 3. SQL, Modélisation & NoSQL Conteneurisé — *Laplace Immo, Medical & Airbnb* (P03, P05, P07 & P08)
+* **[P03 — Laplace Immo](https://github.com/GodiForge/p03-creation-bdd-sql-laplace-immo)** : modélisation `MCD/MLD/MPD`, base relationnelle `3NF` sur données foncières (DVF) et requêtage avancé (`CTE`, *Window Functions*).
+* **[P05 — Medical Data](https://github.com/GodiForge/p05-medical-data-to-mongodb)**, **[P07 — Airbnb](https://github.com/GodiForge/p07-nos-cites-airbnb-mongodb)** & **[P08 — Green & Coop](https://github.com/GodiForge/p08_green-and-coop)** : ingestion multi-sources (`Airbyte`), migrations `MongoDB`, agrégations volumétriques, conteneurisation `Docker`, contrôle d'accès `RBAC` et plans de tests.
 
 ---
 
-### Labo Personnel & Projets Techniques (Homelab)
+## Les 13 projets du parcours Data Engineer
 
-Par passion pour l'infrastructure, les réseaux et l'automatisation, j'entretiens un environnement personnel dédié à l'expérimentation système et data :
-
-* **Virtualisation & Administration `Proxmox VE` :** déploiement et maintenance d'un hyperviseur sous Debian/Proxmox hébergeant des machines virtuelles (Linux/Windows) et conteneurs isolés, gestion du stockage, des mises à jour système et des sauvegardes.
-* **Architecture de Vidéosurveillance IP :** mise en place et administration d'une infrastructure locale de vidéosurveillance (gestion de flux caméra IP / RTSP, rétention sécurisée des enregistrements, segmentation réseau et accès distant chiffré via VPN).
-* **Self-Hosting & Bancs d'essai Data/IA :** déploiement de services conteneurisés (`Docker`), scripts d'automatisation Python/Bash et tests d'outils data open source en environnement local avant passage sur le Cloud.
-
----
-
-### Récapitulatif des 13 Projets — Parcours Data Engineer
-
-| Projet | Ce que j'ai réalisé | Outils & Technologies | Compétences acquises |
+| Projet (Dépôt GitHub) | Réalisation & Résultats clés | Outils & Technologies | Compétences & Valeur ajoutée |
 | :--- | :--- | :--- | :--- |
-| **[P01 — Découverte & Cadrage](https://github.com/GodiForge/p01_decouverte_formation_data_engineer)** | Définition de la trajectoire d'évolution *Data Qualiticien → Data Engineer*, planification agile des 13 projets et mise en place de l'environnement collaboratif. | `Git`, `GitHub`, `Trello`, `IA générative`, `Méthode Agile` | Cadrage de projet, gestion du temps et des priorités, structuration d'un environnement de travail professionnel. |
-| **[P02 — Systèmes Éducatifs](https://github.com/GodiForge/p02-analyse-donnees-systemes-educatifs)** | Nettoyage, filtrage et analyse statistique des données de la Banque Mondiale pour identifier les pays prioritaires d'une EdTech. | `Python`, `Pandas`, `NumPy`, `Matplotlib`, `Seaborn`, `uv` | Nettoyage d'anomalies sur données brutes, analyse statistique descriptive et visualisation décisionnelle. |
-| **[P03 — Laplace Immo](https://github.com/GodiForge/p03-creation-bdd-sql-laplace-immo)** | Modélisation (`MCD/MLD/MPD`), création d'une base relationnelle normalisée (`3NF`) sur les données foncières (DVF) et requêtage analytique. | `SQL`, `UML`, `SGBDR`, `CTE`, `Window Functions` | Conception de bases relationnelles, intégrité référentielle et écriture de requêtes SQL complexes. |
-| **[P04 — SuperSmartMarket](https://github.com/GodiForge/p04-audit-cube-olap-supersmartmarket)** | Rétro-ingénierie et audit qualité d'un environnement décisionnel et d'un cube OLAP : détection d'anomalies et plan de remédiation. | `OLAP / BI`, `SQL`, `Data Quality`, `Gouvernance` | Audit d'architecture data, analyse des risques projet et appui stratégique à la prise de décision. |
-| **[P05 — Medical Data to MongoDB](https://github.com/GodiForge/p05-medical-data-to-mongodb)** | Pipeline automatisé de nettoyage et migration de données médicales vers MongoDB, conteneurisé avec Docker et sécurisé par rôles. | `Python`, `MongoDB`, `Docker`, `NoSQL`, `RBAC` | Conteneurisation de flux data, mise en place de l'authentification/RBAC et documentation d'exploitation. |
-| **[P06 — Seattle Energy](https://github.com/GodiForge/p06-predict-conso-seattle-energy)** | Préparation des données et entraînement de modèles supervisés pour prédire la consommation énergétique des bâtiments de Seattle. | `Python`, `Scikit-learn`, `Pandas`, `API REST`, `Git/GitHub` | Feature engineering, entraînement/évaluation de modèles ML et exposition des résultats via API. |
-| **[P07 — Nos Cités Airbnb](https://github.com/GodiForge/p07-nos-cites-airbnb-mongodb)** | Conception, alimentation et analyse par pipelines d'agrégation d'une base NoSQL sur de grands volumes de données Airbnb. | `Python`, `MongoDB`, `Aggregation Framework`, `NoSQL` | Modélisation documentaire et requêtage sur données massives et architecture de stockage NoSQL. |
-| **[P08 — Green & Coop](https://github.com/GodiForge/p08_green-and-coop)** | Déploiement, paramétrage et validation par tests d'une infrastructure complète de collecte, gouvernance et stockage de données. | `Python`, `Airbyte`, `Docker`, `MongoDB`, `Tests`, `Gouvernance` | Construction d'un système complexe de gestion de données de bout en bout et exécution de plans de tests. |
-| **[P09 — InduTech Tickets POC](https://github.com/GodiForge/p09-indutech-tickets-poc)** | Modélisation d'une infrastructure Cloud et traitement de flux temps réel / distribués pour le suivi de tickets techniques. | `Cloud`, `Apache Spark`, `Redpanda`, `Databricks`, `Python` | Architecture Cloud scalable, traitement distribué (Spark), streaming temps réel et intégration au SI. |
-| **[P10 — Bottleneck Pipeline](https://github.com/GodiForge/p10-bottleneck-kestra-pipeline)** | Création et ordonnancement automatisé d'un pipeline de flux de données avec transformations analytiques et tests de validation. | `Kestra`, `DuckDB`, `Python`, `SQL`, `Tests automatisés` | Orchestration de workflows (DAGs), manipulation rapide avec DuckDB et validation avant mise en prod. |
-| **[P11 — Puls-Events POC RAG](https://github.com/GodiForge/p11-puls-events-rag)** | Développement d'un assistant culturel RAG sur Open Agenda (`1 496` événements, `2 020` chunks) avec évaluation Ragas et interface Streamlit. | `Python 3.12`, `LangChain`, `Mistral AI`, `Faiss`, `Ragas`, `pytest`, `Streamlit` | Conception d'un pipeline RAG complet, embeddings, lutte contre les hallucinations et évaluation LLM. |
-| **[P12 — Sport Data Solution](https://github.com/GodiForge/p12-sport-data-solution-poc)** | Pilotage et automatisation de l'infrastructure data d'une plateforme sportive : ajustement des requêtes et suivi continu des flux. | `Kestra`, `Databricks`, `SQL`, `Python`, `Data Monitoring` | Gestion d'un projet d'infrastructure, optimisation des pipelines et contrôle continu de l'intégration. |
-| **[P13 — Puls-Events MVP & Portfolio](https://github.com/GodiForge/p13_systeme_ia_du_poc_au_mvp_et_portfolio_data_engineer)** | Étude de design et pilotage du passage du POC au MVP scalable : architecture GCP/Qdrant, mémoire Redis, `smolagents`, RGPD et FinOps. | `GCP Cloud Run`, `Qdrant`, `Mistral AI`, `smolagents`, `Redis`, `FastAPI`, `Langfuse` | Architecture IA scalable, cadrage produit (`MoSCoW`, risques, planning), chiffrage `Build/OPEX` et posture conseil. |
+| **[P01 — Découverte & Cadrage](https://github.com/GodiForge/p01_decouverte_formation_data_engineer)** | Trajectoire *Data Qualiticien → Data Engineer*, cartographie des compétences et planification agile des 13 projets. | `Git`, `GitHub`, `Markdown`, `Notion / Outline` | Cadrage de parcours, priorisation et structuration documentaire. |
+| **[P02 — Systèmes Éducatifs](https://github.com/GodiForge/p02-analyse-donnees-systemes-educatifs)** | Nettoyage et analyse statistique des données Banque Mondiale pour cibler les pays prioritaires d'une EdTech. | `Python`, `Pandas`, `NumPy`, `Matplotlib`, `Seaborn`, `uv` | Qualité de données, statistiques descriptives et dataviz décisionnelle. |
+| **[P03 — Laplace Immo](https://github.com/GodiForge/p03-creation-bdd-sql-laplace-immo)** | Modélisation (`MCD/MLD/MPD`), BDD relationnelle `3NF` (DVF) et analyse des prix au m². | `SQL`, `UML`, `SGBDR`, `CTE`, `Window Functions` | Architecture relationnelle, intégrité et requêtage SQL avancé. |
+| **[P04 — SuperSmartMarket](https://github.com/GodiForge/p04-audit-cube-olap-supersmartmarket)** | Audit qualité d'un environnement BI / cube OLAP : détection d'anomalies et plan de remédiation. | `OLAP / BI`, `SQL`, `Data Quality`, `Gouvernance` | Audit d'architecture data et appui stratégique métier. |
+| **[P05 — Medical Data to MongoDB](https://github.com/GodiForge/p05-medical-data-to-mongodb)** | Pipeline automatisé de nettoyage/migration vers MongoDB conteneurisé et sécurisé par rôles. | `Python`, `MongoDB`, `Docker`, `NoSQL`, `RBAC` | Conteneurisation de flux, sécurité RBAC et runbook. |
+| **[P06 — Seattle Energy](https://github.com/GodiForge/p06-predict-conso-seattle-energy)** | *Feature engineering* et régression supervisée pour prédire la consommation énergétique, exposée via API. | `Python`, `Scikit-learn`, `Pandas`, `API REST`, `Git` | Modélisation ML supervisée, évaluation et exposition API. |
+| **[P07 — Nos Cités Airbnb](https://github.com/GodiForge/p07-nos-cites-airbnb-mongodb)** | Modélisation documentaire et pipelines d'agrégation NoSQL sur de grands volumes Airbnb. | `Python`, `MongoDB`, `Aggregation Framework` | Architecture NoSQL et requêtage analytique massif. |
+| **[P08 — Green & Coop](https://github.com/GodiForge/p08_green-and-coop)** | Déploiement et validation par plans de tests d'une infrastructure complète de collecte multi-sources. | `Python`, `Airbyte`, `Docker`, `MongoDB`, `Tests` | Intégration data de bout en bout et gouvernance. |
+| **[P09 — InduTech Tickets POC](https://github.com/GodiForge/p09-indutech-tickets-poc)** | Architecture Cloud et traitement distribué / temps réel pour le suivi de tickets techniques. | `Cloud`, `Apache Spark`, `Redpanda`, `Databricks` | Streaming temps réel, calcul distribué et architecture Cloud. |
+| **[P10 — Bottleneck Pipeline](https://github.com/GodiForge/p10-bottleneck-kestra-pipeline)** | Pipeline analytique automatisé avec transformations rapides et tests pré-production. | `Kestra`, `DuckDB`, `Python`, `SQL`, `Tests auto.` | Orchestration de DAGs, analytique performante et CI/CD. |
+| **[P11 — Puls-Events POC RAG](https://github.com/GodiForge/p11-puls-events-rag)** | Chatbot RAG Open Agenda (`1 496` év., `2 020` chunks) : Hit Rate@5 `100 %`, `6/6` pytest, Ragas `0,81–0,92`, `2,06 s`. | `Python 3.12`, `LangChain`, `Mistral AI`, `Faiss`, `Ragas`, `Streamlit` | Pipeline RAG complet, embeddings `1 024D`, réduction des hallucinations et éval. LLM. |
+| **[P12 — Sport Data Solution](https://github.com/GodiForge/p12-sport-data-solution-poc)** | Automatisation des pipelines d'une plateforme sportive, optimisation SQL et suivi des flux. | `Kestra`, `Databricks`, `SQL`, `Python`, `Monitoring` | Pilotage d'infrastructure data et qualité continue. |
+| **[P13 — Puls-Events MVP & Portfolio](https://github.com/GodiForge/p13_systeme_ia_du_poc_au_mvp_et_portfolio_data_engineer)** | Design & pilotage POC → MVP (`< 2 s` p50, Redis, `smolagents`, RGPD) : `3 450 €` Build / `~198 €/mois` OPEX. | `GCP Cloud Run`, `Qdrant Cloud`, `Mistral AI`, `Redis`, `FastAPI`, `Langfuse` | Architecture IA scalable, cadrage `MoSCoW`, risques et FinOps. |
 
 ---
 
-### Retour d'expérience : Ce qui me passionne & Les défis relevés
+## Stack technique
 
-* **Ce que j'aime particulièrement :**
-  * **Concevoir des architectures de données propres et pérennes :** modéliser des bases relationnelles (`SQL`), patrimoniales ou orientées documents (`MongoDB`) et structurer des flux `ETL` automatisés et fiables.
-  * **Garantir la qualité et la gouvernance de la donnée :** auditer les sources, éliminer les anomalies en amont (héritage de mon expertise en *Data Quality* et *Bases de Données Patrimoniales*) et rendre les données directement exploitables par les métiers.
-  * **Fédérer le terrain et la technique :** traduire des besoins opérationnels concrets en solutions data robustes, en maintenant une communication claire avec les utilisateurs, prestataires et décideurs.
-* **Ce qui m'a le plus challengé (et fait progresser) :**
-  * **Le basculement de l'infrastructure physique vers le Cloud 100 % managé :** habitué aux serveurs physiques, à la virtualisation (`Proxmox`, `VMware`) et aux réseaux locaux, l'adoption des architectures serverless (`Cloud Run`), des pipelines distribués (`Spark`, `Databricks`) et du pilotage financier **FinOps** a représenté un changement de paradigme stimulant, désormais pleinement intégré.
-  * **La rigueur de l'ingénierie logicielle collaborative :** l'intégration systématique des tests unitaires (`pytest`), des évaluations automatisées (`Ragas`) et des workflows `Git` a transformé ma manière de livrer du code en production.
+| Domaine | Technologies & Pratiques |
+| :--- | :--- |
+| **Ingénierie & Orchestration** | `Python`, `Pandas`, `PyArrow`, `NumPy`, `Parquet`, `Kestra`, `Airbyte`, `Apache Spark`, `Redpanda/Kafka`, `DuckDB`, `Databricks` |
+| **Bases de données & Modélisation** | `SQL` (`MCD/MLD/MPD`, `3NF`, `CTE`, *Window Functions*), `MongoDB` (agrégations, `RBAC`), `Qdrant Cloud`, `Faiss`, SIG / bases patrimoniales |
+| **IA, NLP & Machine Learning** | RAG, `LangChain`, `Mistral AI`, `smolagents`, `Ragas`, `Scikit-learn`, `FastAPI`, `Streamlit` |
+| **Cloud, DevOps & Sécurité** | `GCP` (`Cloud Run`, `Memorystore Redis`, `GCS`, `Secret Manager`), `Docker`, `Git`, `GitHub Actions`, `pytest`, `JWT`, `RGPD`, `Linux`, `Proxmox VE` |
+| **Pilotage, BI & FinOps** | `Power BI`, `OLAP`, *Data Quality*, Agile (`MoSCoW`, risques), chiffrage `BUILD` / `OPEX` |
 
 ---
 
-### Échanger & Collaborer
+## Parcours antérieur & Labo personnel (en bref)
 
-Passionné par l'ingénierie des données, les infrastructures et l'industrialisation des solutions IA, je reste disponible pour échanger autour de retours d'expérience techniques ou de projets Data :
+* **Énergie, Smart Grids & Data Quality (+15 ans)** : suivi des chaînes communicantes (compteurs intelligents), pipelines `Python`/`Parquet` et tableaux de bord `Power BI` en **ingénierie nucléaire**, animation de revues de performance.
+* **Cartographie patrimoniale & Prestataires** : administration de bases réseaux électriques (vectoriel / transition raster) et pilotage qualité/financier de cabinets de géomètres-topographes.
+* **Terrain & Relation métier** : diagnostic technique sur site, métrologie de précision, pédagogie et gestion de situations sensibles.
+* **Homelab** : administration `Proxmox VE` (VM Linux/Windows, backups), vidéosurveillance IP (`RTSP`, segmentation réseau, `VPN`) et bancs d'essai `Docker` / Python en auto-hébergement.
+
+---
+
+## Bilan du parcours Data Engineer
+
+* **Ce qui m'anime :** bâtir des architectures propres et des flux ETL fiables, sécuriser la qualité de la donnée à la source et traduire des besoins métier concrets en solutions utiles.
+* **Principaux défis relevés :** passer de l'infrastructure physique/virtualisée au **Cloud serverless et managé** (`Cloud Run`, `Spark`, `Databricks`, culture **FinOps**) et systématiser la rigueur logicielle (`pytest`, `Ragas`, `Git`).
+
+---
+
+## Contact
 
 * **LinkedIn :** [linkedin.com/in/mikael-godinho](https://www.linkedin.com/in/mikael-godinho/)
 * **Email :** [mikael.godinho@gmail.com](mailto:mikael.godinho@gmail.com)
