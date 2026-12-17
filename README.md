@@ -14,7 +14,7 @@
 
 ## À propos
 
-En parcours **Data Engineer (Niveau 7 / Bac+5 — Expert en ingénierie et science des données)**, je conçois des pipelines ETL/ELT, des architectures Cloud scalables et des solutions IA/RAG prêtes pour la production.
+En cours de parcours sur la formation **Data Engineer (Niveau 7 / Bac+5 — Expert en ingénierie et science des données)**, je conçois des pipelines ETL/ELT, des architectures Cloud scalables et des solutions IA/RAG prêtes pour la production.
 
 
 Mon parcours s'appuie sur une base technique de **plus de 15 ans dans l'énergie et l'industrie** (BTS Électrotechnique, BTS Réseaux & Télécoms), qui m'a donné une culture concrète de la **fiabilité**, de la **qualité de données** (Smart Grids, SIG, ingénierie nucléaire) et du dialogue avec les métiers.
